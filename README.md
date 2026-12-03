@@ -13,11 +13,11 @@ El objetivo de la aplicación es comunicar los hallazgos del análisis técnico 
 ## Dashboard publicado
 
 🔗 **Link directo a la aplicación en Streamlit Community Cloud:**  
-`https://TU_APP_AQUI.streamlit.app` *(Reemplaza este enlace con la URL pública generada al hacer deploy en share.streamlit.io)*
+`[https://TU_APP_AQUI.streamlit.app](https://tarea4-dashboard-energia-82bcpy2jmekhvkqnbzmqst.streamlit.app/)` 
 
 ### Captura de pantalla del dashboard
 
-![Captura del dashboard](captura_dashboard.png)
+![Captura del dashboard](Captura de pantalla 2026-12-03 172316)
 
 *(Guarda una captura de pantalla del dashboard abierto en tu navegador con el nombre `captura_dashboard.png` en esta misma carpeta para que se vea aquí en GitHub).*
 
