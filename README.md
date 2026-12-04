@@ -1,6 +1,6 @@
 # ⚡ Dashboard Interactivo — Panorama Global de Plantas de Energía Eléctrica
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://TU_APP_AQUI.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://tarea4-dashboard-energia-82bcpy2jmekhvkqnbzmqst.streamlit.app/)
 
 ## Descripción del proyecto
 
@@ -13,13 +13,11 @@ El objetivo de la aplicación es comunicar los hallazgos del análisis técnico 
 ## Dashboard publicado
 
 🔗 **Link directo a la aplicación en Streamlit Community Cloud:**  
-`[https://TU_APP_AQUI.streamlit.app](https://tarea4-dashboard-energia-82bcpy2jmekhvkqnbzmqst.streamlit.app/)` 
+https://tarea4-dashboard-energia-82bcpy2jmekhvkqnbzmqst.streamlit.app/
 
 ### Captura de pantalla del dashboard
 
-![Captura del dashboard](Captura de pantalla 2026-12-03 172316)
-
-*(Guarda una captura de pantalla del dashboard abierto en tu navegador con el nombre `captura_dashboard.png` en esta misma carpeta para que se vea aquí en GitHub).*
+![Captura del dashboard](Captura%20de%20pantalla%202026-12-03%20172316.png)
 
 ---
 
@@ -38,8 +36,8 @@ Para ejecutar este proyecto en tu computador local, sigue estos pasos:
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
-   cd TU_REPOSITORIO
+   git clone https://github.com/prodigyDFGomez/tarea4-dashboard-energia.git
+   cd tarea4-dashboard-energia
    ```
 
 2. **Crear un entorno virtual (opcional, recomendado):**
